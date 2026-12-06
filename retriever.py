@@ -35,7 +35,22 @@ SYNONYMS = {
     "sem": ["semester"], "semester": ["sem"],
     "credit": ["credits"],
     "marks": ["mark"], "mark": ["marks"],
+    "subject": ["course"],
 }
+
+# Table pages are hard for keyword search: every syllabus page says "course" and "semester VII".
+# The course-list tables are headed "SEMESTER VII TEACHING SCHEME", so those chunks get extra
+# index-only words matching how students ask ("courses / subjects in sem 7"). The text sent to
+# the model is unchanged.
+SCHEME_HEADING = re.compile(r"semester\s*[-–]?\s*([ivx]+)\s+teaching\s+scheme", re.I)
+
+
+def _index_labels(text: str) -> str:
+    m = SCHEME_HEADING.search(text)
+    if not m:
+        return ""
+    n = m.group(1)
+    return f" list of courses subjects in semester {n} sem {n} course list subject list" * 2
 
 ROMAN = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8"}
 ROMAN.update({v: k for k, v in list(ROMAN.items())})
@@ -54,6 +69,7 @@ def stem(word: str) -> str:
 def tokenize(text: str) -> list[str]:
     text = text.lower()
     text = re.sub(r"\bt\s*-\s*([12])\b", r"t\1", text)   # "T-1" / "T - 2" -> t1 / t2
+    text = re.sub(r"\bai\s*(?:&|and)\s*ds\b|\baids\b", "ai ds", text)  # "AIDS" / "AI&DS" -> AI-DS
     tokens = []
     for t in re.findall(r"[a-z0-9]+", text):
         if t in STOPWORDS:
@@ -74,7 +90,7 @@ class Retriever:
             self.chunks = [json.loads(line) for line in f if line.strip()]
         # Title is included so "academic calendar" matches the calendar document.
         # BM25Plus keeps word weights positive even with only a few documents (BM25Okapi doesn't).
-        docs = [tokenize(c["title"] + " " + c["text"]) for c in self.chunks]
+        docs = [tokenize(c["title"] + " " + c["text"] + _index_labels(c["text"])) for c in self.chunks]
         self.bm25 = BM25Plus(docs)
         self.vocab = [set(d) for d in docs]
         self.by_id = {c["id"]: c for c in self.chunks}

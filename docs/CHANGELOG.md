@@ -66,6 +66,20 @@ Average response time: 1.5 s. Results: `eval/results_20261206_1458.csv` (see the
   Fix: the prompt says the answer must never be empty, and `assistant.py` adds a fallback sentence.
 - Evaluation runs no longer write to the Faculty view logs (`log=False`).
 
+## v2.2: a new phrasing failed while I was trying the app
+- Asked **"what are the courses in sem VII of AIDS"** (no word "core", and "AIDS" instead of "AI-DS").
+  It refused. Search never sent the course table (syllabus p.8, ranked **#53**), so the model correctly
+  said it didn't know. The test set had only one phrasing of this question, so the evaluation missed it.
+- Causes: "AIDS" was stemmed to "aid" and matched nothing; "course", "semester" and "VII" appear on
+  almost every syllabus page, so the table didn't stand out.
+- Fixes in `retriever.py`: "AIDS" / "AI&DS" are read as AI-DS; "subject" = "course"; and chunks headed
+  "SEMESTER VII TEACHING SCHEME" get extra **index-only** labels ("list of courses / subjects in sem 7").
+  The text sent to the model is unchanged.
+- Result: p.8 ranks **#2** for that phrasing (and in the top 3 for "subjects in sem 7 AI&DS"); "sem 8"
+  questions now find the Sem VIII table. Search score stays **25/25**. The re-asked question now lists all
+  9 Sem VII courses, checked by hand against p.8.
+- **Lesson:** a test set needs several phrasings of the same question, not just one.
+
 ## Still failing (honest list, ideas for v3)
 - Q14 is no longer failing (see above), but table pages are still hard for keyword search.
   *v3 idea:* semantic (embedding) search, or extracting tables into labelled text.
