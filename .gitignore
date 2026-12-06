@@ -1,0 +1,10 @@
+﻿.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/index/*
+!data/index/.gitkeep
+logs/*
+!logs/.gitkeep
+docs/_writeup.html

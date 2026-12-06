@@ -1,0 +1,69 @@
+AI-DS DEPARTMENT LIBRARY - LIST OF BOOKS AVAILABLE
+Department of Artificial Intelligence and Data Science, KJSIT. Books available in the departmental library.
+
+Book: Hands on Deep Learning Algorithms with Python | Author: Sudharsan Ravichandiran | Edition: First | Publisher: Packt | Accession No: KJSIEIT/AI-DS/0001
+Book: Deep Learning for Beginners | Author: Dr. Pablo Rivas | Edition: First | Publisher: Packt | Accession No: KJSIEIT/AI-DS/0002
+Book: Neural  Network Projects with Python | Author: James Loy | Edition: First | Publisher: Packt | Accession No: KJSIEIT/AI-DS/0003
+Book: Hands on Mathematics for Deep Learning | Author: Jay Dawani | Edition: First | Publisher: Packt | Accession No: KJSIEIT/AI-DS/0004
+Book: Project Management | Author: Kundan K. Gautam  | Edition: Second | Publisher: Techknowledge | Accession No: KJSIEIT/AI-DS/0005
+Book: SoftwareEngineering | Author: Roger S. Pressman | Edition: Eight | Publisher: MC Graw Hill | Accession No: KJSIEIT/AI-DS/0006
+Book: SoftwareEngineering | Author: Roger S. Pressman | Edition: Eight | Publisher: MC Graw Hill | Accession No: KJSIEIT/AI-DS/0007
+Book: Introduction to Data Science | Author: B. Uma Maheswari | Edition: First | Publisher: Wiley | Accession No: KJSIEIT/AI-DS/0008
+Book: Introduction to Data Science | Author: B. Uma Maheswari | Edition: First | Publisher: Wiley | Accession No: KJSIEIT/AI-DS/0009
+Book: Data Mining Concepts and Techniques | Author: Jiawei Han | Edition: Third | Publisher: Elesevier | Accession No: KJSIEIT/AI-DS/0010
+Book: Data Mining Concepts and Techniques | Author: Jiawei Han | Edition: Third | Publisher: Elesevier | Accession No: KJSIEIT/AI-DS/0011
+Book: Gate 2023 Computer Science & Information Technology | Author: _ | Edition: _ | Publisher: G.K.Publication Ltd. | Accession No: KJSIEIT/AI-DS/0012
+Book: Gate 2023 Computer Science & Information Technology | Author: _ | Edition: _ | Publisher: G.K.Publication Ltd. | Accession No: KJSIEIT/AI-DS/0013
+Book: Data Warehousing | Author: Reema Thareja | Edition: First | Publisher: Oxford | Accession No: KJSIEIT/AI-DS/0014
+Book: Introduction to Computing and Problem Solving Using Python | Author: E Balagurusamy | Edition: Ninenth Reprint  | Publisher: MC Graw Hill | Accession No: KJSIEIT/AI-DS/0015
+Book:  Data visualization: A sucessful design process | Author: Andy Kirk  | Edition: First | Publisher:  Packet Publication | Accession No: KJSIEIT/AI-DS/0016
+Book: Internet of Things: A Hands-on Approach | Author: ArshdeepBahga and Vijay Madisetti | Edition: First | Publisher: Universities Press.  | Accession No: KJSIEIT/AI-DS/0017
+Book: Natural Language Processing with Python | Author: Steven Bird | Edition: First | Publisher: Shroff/O'Reilly | Accession No: KJSIEIT/AI-DS/0018
+Book: Bioinformatics Programming using Python | Author: Mitchell Model | Edition: First | Publisher: Shroff/O'Reilly | Accession No: KJSIEIT/AI-DS/0019
+Book: Practical Artificial Intelligence with Swift  | Author: Mars Geldard | Edition: First | Publisher: Shroff/O'Reilly | Accession No: KJSIEIT/AI-DS/0020
+Book: Python for Programmers | Author: Paul Deitel | Edition: First | Publisher: Pearson | Accession No: KJSIEIT/AI-DS/0021
+Book: Introduction to Industrial Internet of thing & Industry 4.0 | Author: Sudip Mishra, Chandan Roy | Edition: First | Publisher: CRC Press | Accession No: KJSIT/AI-DS/0022
+Book: Introduction to Industrial Internet of thing & Industry 4.0 | Author: Sudip Mishra, Chandan Roy | Edition: First | Publisher: CRC Press | Accession No: KJSIT/AI-DS/0023
+Book: Doing Data Science | Author: Rachel Schutt & Cathy O'Neil | Edition: First | Publisher: Shroff/O'Reilly | Accession No: KJSIT/AI-DS/0024
+Book: Doing Data Science | Author: Rachel Schutt & Cathy O'Neil | Edition: First | Publisher: Shroff/O'Reilly | Accession No: KJSIT/AI-DS/0025
+Book: Speech & Language Processing | Author: Daniel Jurafsky, James H. Martin | Edition: Second | Publisher: Pearson | Accession No: KJSIT/AI-DS/0026
+Book: Speech & Language Processing | Author: Daniel Jurafsky, James H. Martin | Edition: Second | Publisher: Pearson | Accession No: KJSIT/AI-DS/0027
+Book: Computer Graphics C version | Author: Donald D. Hearn, M.Pauline Baker | Edition: Second | Publisher: Pearson | Accession No: KJSIT/AI-DS/0028
+Book: Computer Graphics C version | Author: Donald D. Hearn, M.Pauline Baker | Edition: Second | Publisher: Pearson | Accession No: KJSIT/AI-DS/0029
+Book: Hands on Ethical Hacking & Network Defense | Author: Michal T. Simpson
+Nicholas D. Anti | Edition: Fourth | Publisher: Cengage | Accession No: KJSIT/AI-DS/0030
+Book: An Introduction to Internet of Things | Author: Rahul Dubey | Edition: nan | Publisher: Cengage | Accession No: KJSIT/AI-DS/0031
+Book: AICRA Future Tech (Magzine) | Author: _ | Edition: Volume 06
+issue 1 | Publisher: weboccult Technologies | Accession No: KJSIT/AI-DS/0032
+Book: Foundations of software Testing | Author: Grahan/ Black | Edition: Fourth | Publisher: Cengage | Accession No: KJSIT/AI-DS/0033
+Book: Design Thinking | Author: Anuja Agarwal | Edition: _ | Publisher: Cengage | Accession No: KJSIT/AI-DS/0034
+Book: Linear Algebra and its Applications | Author: Gilbert strang | Edition: Fourth | Publisher: Cengage | Accession No: KJSIT/AI-DS/0035
+Book: Data Science on the Google Cloud Platform | Author: Valliappa Lakshmanan | Edition: Second | Publisher: Shroff/O'Reilly | Accession No: KJSIT/AI-DS/0036
+Book: Data Analysis with Open Source Tools | Author: Philipp Janert | Edition: Tenth Reprint | Publisher: Philipp Janert | Accession No: KJSIT/AI-DS/0037
+Book: Big Data Analytics with R and Hadoop | Author: Vignesh Prajapati | Edition: First | Publisher:  Packet Publication | Accession No: KJSIT/AI-DS/0038
+Book: Fundamentals of Deep Learning, 2nd Edition | Author: by Nithin Buduma, Nikhil Buduma | Edition: Second | Publisher: Shroff/O'Reilly | Accession No: KJSIT/AI-DS/0039
+Book: Practical Data Science With SAP ISBN:9789352139064 | Author: Greg Foss and paul Modderman | Edition: Second | Publisher: Shroff/O'Reilly | Accession No: KJSIT/AI-DS/0040
+Book: Artificial Intelligence in Finance: A Python-Based Guide (ISBN:) | Author: Yves Hipisch | Edition: Second | Publisher: Shroff/O'Reilly | Accession No: KJSIT/AI-DS/0041
+Book: Cyber Security and Cyber Laws | Author: Alfred Basta | Edition: Fourth | Publisher: Cengage | Accession No: KJSIT/AI-DS/0042
+Book: Web Designing and development training guide | Author: Satish Jain | Edition: First 2015
+Reprint 2023 | Publisher: BPB | Accession No: KJSIT/AI-DS/0043
+Book: Web Designing and development training guide | Author: Satish Jain | Edition: First 2015
+Reprint 2023 | Publisher: BPB | Accession No: KJSIT/AI-DS/0044
+Book:   Advance Excel 2016 Training Guide | Author: Ritu Arora | Edition: First 2018
+Reprint 2025 | Publisher: BPB | Accession No: KJSIT/AI-DS/0045
+Book:   Advance Excel 2016 Training Guide | Author: Ritu Arora | Edition: First 2018
+Reprint 2025 | Publisher: BPB | Accession No: KJSIT/AI-DS/0046
+Book: Analysis and Design of Algorithms | Author: Shefali Singhal | Edition: First 2018
+Reprint 2024 | Publisher: BPB  | Accession No: KJSIT/AI-DS/0047
+Book: Introduction to Python Programming | Author: Dr. Krishna Kumar Mohbey | Edition: First 2022
+Reprint 2023 | Publisher: BPB  | Accession No: KJSIT/AI-DS/0048
+Book: Introduction to Python Programming | Author: Dr. Krishna Kumar Mohbey | Edition: First 2022
+Reprint 2023 | Publisher: BPB  | Accession No: KJSIT/AI-DS/0049
+Book: Analysis and Design of Algorithms | Author: Shefali Singhal | Edition: First 2018
+Reprint 2024 | Publisher: BPB  | Accession No: KJSIT/AI-DS/0050
+Book: Management Information Systems | Author: Kenneth C. Laudon | Edition: Seventeenth | Publisher: Pearson | Accession No: KJSIT/AI-DS/0051
+Book: Management Information Systems | Author: Kenneth C. Laudon | Edition: Seventeenth | Publisher: Pearson | Accession No: KJSIT/AI-DS/0052
+Book:  Discrete Mathematical Structures  | Author: Y N Singh | Edition: Reprint 2019 | Publisher: Wiley | Accession No: KJSIT/AI-DS/0053
+Book:  Discrete Mathematical Structures  | Author: Y N Singh | Edition: Reprint 2019 | Publisher: Wiley | Accession No: KJSIT/AI-DS/0054
+Book: Speech and Language Processing | Author: Daniel Jurafsky | Edition: Second | Publisher: Pearson | Accession No: KJSIT/AI-DS/0055
+Book: Speech and Language Processing | Author: Daniel Jurafsky | Edition: Second | Publisher: Pearson | Accession No: KJSIT/AI-DS/0056
