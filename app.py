@@ -1,4 +1,4 @@
-"""The web app.   Run:  streamlit run app.py"""
+﻿"""The web app.   Run:  streamlit run app.py"""
 import contextlib
 import csv
 import html
@@ -203,7 +203,7 @@ with tab_ask:
     st.markdown('<div class="muted">Try one of these</div>', unsafe_allow_html=True)
     for row_start in range(0, len(EXAMPLES), 2):
         for col, (label, q) in zip(st.columns(2), EXAMPLES[row_start:row_start + 2]):
-            if col.button(label, help=q, use_container_width=True):
+            if col.button(label, help=q, width='stretch'):
                 st.session_state.pending = q
 
     for i, item in enumerate(st.session_state.history):
@@ -263,28 +263,28 @@ with tab_results:
             by_type.append({"Question type": name, "Correct": sum(verdict(r) == "PASS" for r in sub),
                             "Partial": sum(verdict(r) == "PARTIAL" for r in sub),
                             "Wrong": sum(verdict(r) == "FAIL" for r in sub), "Total": len(sub)})
-        st.dataframe(pd.DataFrame(by_type), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(by_type), hide_index=True, width='stretch')
 
         st.markdown("#### Version history")
         hist = []
         for i, (rf, m, rr) in enumerate(runs, 1):
             hist.append({"Run": rf.stem.replace("results_", ""), "Model": m, "Questions run": len(rr),
                          "Correct": sum(verdict(r) == "PASS" for r in rr)})
-        st.dataframe(pd.DataFrame(hist), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(hist), hide_index=True, width='stretch')
         st.caption("The first run stopped at the free daily quota. Details of every change: docs/CHANGELOG.md")
 
         st.markdown("#### Every question")
         table = pd.DataFrame([{"ID": r["id"], "Type": r["type"], "Question": r["question"],
                                "Result": verdict(r), "Reviewer note": r.get("manual_verdict", ""),
                                "Sources cited": r["cited_sources"]} for r in rows])
-        st.dataframe(table, hide_index=True, use_container_width=True, height=420)
+        st.dataframe(table, hide_index=True, width='stretch', height=420)
 
 with tab_docs:
     st.markdown("#### Documents the assistant knows")
     if config.CHUNKS_FILE.exists():
         docs = pd.DataFrame(get_retriever().documents()).rename(
             columns={"title": "Title", "issued_date": "Issued", "chunks": "Passages", "file": "File"})
-        st.dataframe(docs[["Title", "Issued", "Passages", "File"]], hide_index=True, use_container_width=True)
+        st.dataframe(docs[["Title", "Issued", "Passages", "File"]], hide_index=True, width='stretch')
     else:
         st.info("No index yet. Put PDFs in data/raw and click Rebuild.")
     if st.button("Rebuild index from data/raw"):
@@ -313,6 +313,6 @@ with tab_faculty:
                                          "error": "AI error"}).fillna(df["status"])
         st.dataframe(df.sort_values("time", ascending=False).rename(
             columns={"time": "Time", "question": "Question", "status": "Reason"}),
-            hide_index=True, use_container_width=True)
+            hide_index=True, width='stretch')
     else:
         st.info("No unanswered questions yet.")
