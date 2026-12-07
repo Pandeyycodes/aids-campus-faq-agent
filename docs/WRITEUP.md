@@ -7,7 +7,8 @@ AI-DS students keep asking the same questions: how long the internship is, when 
 which electives run in Sem VII, what attendance is required. The answers do exist, but they are spread
 across a 71-page syllabus, exam notices, timetables and policy PDFs. A general chatbot will confidently
 make up an answer, and for rules and deadlines a wrong answer is worse than no answer.
-[Add one real example here: a question you or a friend struggled to find the answer to.]
+For example, "which courses are in Sem VII?" is answered by one table on page 8 of the 71-page syllabus, and
+the hall-ticket dates are split across two separate notices.
 
 ## 2. Approach
 - **Documents:** 11 public documents (syllabus, internship policy, timetable, two hall-ticket notices,
@@ -58,4 +59,6 @@ had the right page in the top 10. Average answer time: 1.5 s.
   The **Faculty view** shows staff the unanswered questions, so the office decides what to publish.
   The interface says it is unofficial and that decisions should be confirmed with the office.
 
-**Demo video (2 min):** [link] · **GitHub:** [link] · Full change log: `docs/CHANGELOG.md`
+**Demo video (2 min):** [drive.google.com/file/d/1DvzW2rb6VjafN_BsKr1DXMeVYG8Ia-tI](https://drive.google.com/file/d/1DvzW2rb6VjafN_BsKr1DXMeVYG8Ia-tI/view?usp=sharing)
+· **GitHub:** [github.com/Pandeyycodes/aids-campus-faq-agent](https://github.com/Pandeyycodes/aids-campus-faq-agent)
+· Full change log: `docs/CHANGELOG.md`

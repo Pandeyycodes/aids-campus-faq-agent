@@ -6,6 +6,14 @@ documents don't cover the question.
 
 Built for the *Campus FAQ agent* exercise: grounding, retrieval and refusal behaviour.
 
+| | |
+|---|---|
+| **Demo video (2 min)** | [Watch on Google Drive](https://drive.google.com/file/d/1DvzW2rb6VjafN_BsKr1DXMeVYG8Ia-tI/view?usp=sharing) |
+| **Write-up (1 page)** | [docs/WRITEUP.pdf](docs/WRITEUP.pdf) |
+| **Test set and results** | [eval/test_questions.csv](eval/test_questions.csv) · [eval/results_20261206_1458.csv](eval/results_20261206_1458.csv) (see `manual_verdict`) |
+| **What failed and what changed** | [docs/CHANGELOG.md](docs/CHANGELOG.md) |
+| **Results** | 29/30 fully correct · 5/5 correct refusals · search finds the right page for 25/25 |
+
 ## How it works
 
 ```
